@@ -36,7 +36,7 @@ const menuContainer = document.getElementById("menuContainer");
 if (menuContainer) {
   const namaButton = [
     "Rehan", "Daman", "Leony", "Ninis", "Ehsan",
-    "Angga", "Wildan", "Cesta", "Sanjaya", "Cl  dya",
+    "Angga", "Wildan", "Cesta", "Sanjaya", "Claudya",
     "Arya", "Vivi", "Cesa", "Vina", "Vell", "Keysha", "Gina", "Paulus", "Unknown"
   ];
 
