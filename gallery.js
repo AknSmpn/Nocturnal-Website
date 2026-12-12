@@ -1,7 +1,7 @@
 const namaList = [
   "Rehan", "Daman", "Leony", "Ninis", "Ehsan",
   "Angga", "Wildan", "Cesta", "Sanjaya", "Claudya",
-  "Arya", "Vivi", "Cesa", "Vina", "Vell", "Keysha", "Gina", "Paulus", "Unknown"
+  "Arya", "Vivi", "Cesa", "Vina", "Osik", "Keysha", "Gina", "Paulus", "Unknown"
 ];
 
 document.addEventListener("DOMContentLoaded", () => {
