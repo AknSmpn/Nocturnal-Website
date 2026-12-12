@@ -36,8 +36,8 @@ const menuContainer = document.getElementById("menuContainer");
 if (menuContainer) {
   const namaButton = [
     "Rehan", "Daman", "Leony", "Ninis", "Ehsan",
-    "Angga", "Wildan", "Cesta", "Sanjaya", "Claudya",
-    "Arya", "Vivi", "Cesa", "Vina", "Vell", "Keysha", "Gina", "Unknown"
+    "Angga", "Wildan", "Cesta", "Sanjaya", "Cl  dya",
+    "Arya", "Vivi", "Cesa", "Vina", "Vell", "Keysha", "Gina", "Paulus", "Unknown"
   ];
 
   namaButton.forEach((nama, i) => {
@@ -49,7 +49,7 @@ if (menuContainer) {
     menuContainer.appendChild(btn);
   });
 
-  window.goToFotbar = function () {
-  window.location.href = "gallery.html?id=fotbar";
+  window.goToFilter = function () {
+  window.location.href = "filter-python.html";
 };
 }
